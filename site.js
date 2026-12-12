@@ -88,11 +88,14 @@
 
   function onScroll() {
     if (raf) return;
-    raf = window.requestAnimationFrame(function () { raf = null; sceneProgress(); });
+    raf = window.requestAnimationFrame(function () { raf = null; sceneProgress(); updateControls(); });
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
   sceneProgress();
+  updateControls();
+  window.addEventListener('scroll', updateControls, { passive: true });
+  window.addEventListener('resize', updateControls);
 
   /* ---------- play / pause / skip ---------- */
   function scrollToScene(i) {
@@ -131,14 +134,11 @@
   }
 
   var controls = document.querySelector('.stage-controls');
-  var portfolio = document.getElementById('portfolio');
-  if (controls && portfolio && 'IntersectionObserver' in window) {
-    var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        controls.classList.toggle('is-hidden', en.isIntersecting);
-      });
-    }, { threshold: 0.06 });
-    cio.observe(portfolio);
+
+  function updateControls() {
+    if (!controls) return;
+    var bottom = stage.getBoundingClientRect().bottom;
+    controls.classList.toggle('is-hidden', bottom < window.innerHeight * 0.85);
   }
 
   document.addEventListener('keydown', function (e) {
