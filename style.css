@@ -147,6 +147,11 @@ h1.page-title{font-family:var(--serif);font-weight:400;font-size:clamp(42px,8vw,
 .footer-links a{text-decoration:none;color:var(--muted)}
 .footer-links a:hover{color:var(--fg)}
 
+
+#portfolio{scroll-margin-top:120px}
+.entry,.tl{scroll-margin-top:90px}
+@media (max-width:760px){#portfolio{scroll-margin-top:150px}}
+
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.is-in{opacity:1;transform:none}
 
