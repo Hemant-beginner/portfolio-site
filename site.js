@@ -130,6 +130,17 @@
     });
   }
 
+  var controls = document.querySelector('.stage-controls');
+  var portfolio = document.getElementById('portfolio');
+  if (controls && portfolio && 'IntersectionObserver' in window) {
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        controls.classList.toggle('is-hidden', en.isIntersecting);
+      });
+    }, { threshold: 0.06 });
+    cio.observe(portfolio);
+  }
+
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && skipBtn) skipBtn.click();
     if (e.key === ' ' && playBtn && document.activeElement === document.body) {
