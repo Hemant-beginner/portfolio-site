@@ -28,7 +28,7 @@ a{color:inherit}
 .wrap{width:min(1200px,100% - var(--pad)*2);margin-inline:auto}
 
 /* ---------- header ---------- */
-.site-header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.site-header{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line)}
 .header-inner{display:flex;align-items:center;gap:26px;height:64px}
 .brand{font-family:var(--serif);font-size:19px;text-decoration:none;letter-spacing:.01em;margin-right:auto}
 .nav{display:flex;gap:22px}
@@ -150,7 +150,7 @@ h1.page-title{font-family:var(--serif);font-weight:400;font-size:clamp(42px,8vw,
 
 #portfolio{scroll-margin-top:120px}
 .entry,.tl{scroll-margin-top:90px}
-@media (max-width:760px){#portfolio{scroll-margin-top:260px}}
+@media (max-width:760px){#portfolio{scroll-margin-top:160px}}
 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
 .reveal.is-in{opacity:1;transform:none}
