@@ -129,7 +129,11 @@
     skipBtn.addEventListener('click', function () {
       stop();
       var target = document.getElementById('portfolio');
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      var header = document.querySelector('.site-header');
+      if (target) {
+        var offset = header ? header.offsetHeight : 0;
+        window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
+      }
     });
   }
 
