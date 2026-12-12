@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work — Hemant Choudhary</title>
+<meta name="description" content="Projects by Hemant Choudhary: SAMRISH client website, Meet India Journeys redesign, Agent Control, Skill Manager, Lostfound and LifeOS. Status stated plainly.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="style.css">
+<script>(function(){try{var t=localStorage.getItem('hc-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">Hemant Choudhary</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="work.html">Work</a>
+      <a href="journey.html">Journey</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <a class="mode-link" href="index.html#stage">Cinematic</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme">
+        <span class="theme-dot" aria-hidden="true"></span><span class="theme-label">Dark</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap page-head reveal">
+    <p class="eyebrow">Project register</p>
+    <h1 class="page-title">Work, with the<br>status stated.</h1>
+    <p class="page-lede">Six projects: one finished and live for a client, two in active development, three concepts I intend to build. A concept is not a product, so each one says what it is.</p>
+  </div>
+
+  <div class="wrap">
+    <article class="entry reveal" id="samrish">
+      <div class="entry-head"><h3>SAMRISH</h3><span class="tag">Completed &middot; Client</span></div>
+      <p>A website for a sound-healing studio in Sodala, Jaipur: the studio's story, session pages, and an enquiry flow that emails the owner directly. Built, handed over and live. My first paid client work.</p>
+      <p>The interesting part was not the stack. It was learning that a small business needs the enquiry to arrive, the page to load on a cheap phone, and the owner to be able to read it without me.</p>
+      <p class="stack">Next.js 15 &middot; React 19 &middot; TypeScript &middot; Tailwind CSS &middot; Nodemailer</p>
+      <p class="entry-link"><a href="https://samrish.in" target="_blank" rel="noopener">samrish.in <span aria-hidden="true">&#8599;</span></a></p>
+    </article>
+
+    <article class="entry reveal" id="agent-control">
+      <div class="entry-head"><h3>Agent Control</h3><span class="tag">In progress</span></div>
+      <p>A desktop control plane for running several AI agents at the same time: one console, a session per agent, and a visible record of what each one did. I built it because I was running too many agents in too many windows and losing track of all of them.</p>
+      <p class="stack">Tauri v2 &middot; Rust &middot; TypeScript &middot; Desktop</p>
+    </article>
+
+    <article class="entry reveal" id="skill-manager">
+      <div class="entry-head"><h3>Skill Manager</h3><span class="tag">In progress</span></div>
+      <p>A local-first tool for managing what an AI agent is allowed to do, with approval gates before anything runs. It ships as a Windows installer, which means it has to be small, signed, and safe to hand to someone who is not me.</p>
+      <p class="stack">Rust &middot; Tauri &middot; MCP server &middot; CLI</p>
+    </article>
+
+    <article class="entry reveal" id="lostfound">
+      <div class="entry-head"><h3>Lostfound</h3><span class="tag">Concept</span></div>
+      <p>An offline-first Android app for finding anything you saved: screenshots, links, notes, the thing you know you kept somewhere. It indexes on the phone, works without a connection, and asks for a fingerprint before it opens.</p>
+      <p>The concept has been in my head for months, which is exactly why it is labelled a concept. The first build is next.</p>
+      <p class="stack">Kotlin &middot; Jetpack Compose &middot; Full-text search &middot; Android</p>
+    </article>
+
+    <article class="entry reveal" id="tourism">
+      <div class="entry-head"><h3>Meet India Journeys redesign</h3><span class="tag">In progress</span></div>
+      <p>A redesign of a tourism client's website, worked page by page from hand-drawn sketches: a 3D monument landing, an exploration view, and monument detail pages, with every booking routed to an enquiry rather than a payment. The planning set is done; the build is not.</p>
+      <p class="stack">Design system &middot; 3D monuments &middot; Enquiry flow</p>
+    </article>
+
+    <article class="entry reveal" id="lifeos">
+      <div class="entry-head"><h3>LifeOS</h3><span class="tag">Concept</span></div>
+      <p>A personal command center: plan the day, block the time, keep the record. My attempt at one place that holds what I am actually doing instead of five apps that each hold a piece of it.</p>
+      <p class="stack">TypeScript &middot; React &middot; Web app</p>
+    </article>
+  </div>
+
+  <div class="wrap">
+    <p class="more reveal"><a href="https://github.com/Hemant-beginner" target="_blank" rel="noopener">Public code on GitHub <span aria-hidden="true">&#8599;</span></a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>Hemant Choudhary &middot; Sikar, Rajasthan</p>
+    <p class="footer-links">
+      <a href="https://www.linkedin.com/in/hemant-choudhary-577644359/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Hemant-beginner" target="_blank" rel="noopener">GitHub</a>
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>Still becoming &middot; December 2026</p>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
