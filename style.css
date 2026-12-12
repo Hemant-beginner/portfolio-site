@@ -62,7 +62,7 @@ a{color:inherit}
 .stage-title .sub{margin-top:26px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--stage-muted)}
 
 .stage-controls{position:fixed;left:0;right:0;bottom:0;z-index:55;transition:opacity .3s,transform .3s;padding:0 var(--pad) 18px;display:flex;align-items:center;gap:16px;background:linear-gradient(to top,rgba(10,10,11,.9),rgba(10,10,11,0))}
-.stage-controls.is-hidden{opacity:0;pointer-events:none;transform:translateY(12px)}
+.stage-controls.is-hidden{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(12px)}
 .stage-controls button{font:inherit;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--stage-fg);background:transparent;border:1px solid rgba(239,233,221,.28);border-radius:999px;padding:8px 14px;cursor:pointer}
 .stage-controls button:hover{border-color:var(--stage-fg)}
 .stage-progress{flex:1;height:1px;background:rgba(239,233,221,.22);position:relative}
